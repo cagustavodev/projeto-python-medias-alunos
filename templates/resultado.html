@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+    <h1>Resultado do Aluno</h1>
+
+    <p><strong>Nome:</strong> {{ nome }}</p>
+    <p><strong>Idade:</strong> {{ idade }}</p>
+    <p><strong>Categoria:</strong> {{ categoria }}</p>
+
+    <p><strong>Notas:</strong> {{ notas }}</p>
+    <p><strong>Média:</strong> {{ "%.2f"|format(media) }}</p>
+
+    <p><strong>Situação:</strong> {{ situacao }}</p>
+
+    <br>
+    <a href="/">Voltar</a>
+</body>
+</html>
